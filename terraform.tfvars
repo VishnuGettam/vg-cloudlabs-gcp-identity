@@ -11,8 +11,8 @@ groups = {
   }
   "gcp-vg-cloudlabs-readers@vg-cloudlabs.in" = {
     display_name = "gcp-vg-cloudlabs-readers"
-    description  = "list of readers for vg-cloudlabs organization" # new → 1 in-place change
+    description  = "list of readers for vg-cloudlabs organization"
     owners       = ["admin@vg-cloudlabs.in"]
-    members      = ["honeygettam@vg-cloudlabs.in", "divyashreemv@vg-cloudlabs.in"]
+    members      = ["honeygettam@vg-cloudlabs.in", "divyashreemv@vg-cloudlabs.in", "vihaangettam@vg-cloudlabs.in"]
   }
 }
