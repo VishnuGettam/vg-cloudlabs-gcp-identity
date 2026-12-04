@@ -1,0 +1,31 @@
+# Terraform working directories
+.terraform/
+
+# State (lives in GCS, never in Git)
+*.tfstate
+*.tfstate.*
+
+# Plan files (contain config and state)
+tfplan
+*.tfplan
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Local-only overrides (first-run backend override etc.)
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Auto-loaded var files (not used; keep out to avoid surprises)
+*.auto.tfvars
+*.auto.tfvars.json
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+
+# Committed on purpose (do NOT ignore):
+#   terraform.tfvars, terraform.tfvars.example, backend.hcl, .terraform.lock.hcl
